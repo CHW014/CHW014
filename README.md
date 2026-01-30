@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there 👋 I'm Hongwei Cheng
+
+- 🎓 UNSW CS student
+- 💻 Interested in Web / Algorithms
+
+## Projects
+- [Project A: UNSW COMP1531 group project](https://nw-syd-gitlab.cseunsw.tech/COMP1531/25T3/groups/T17A_EAGLE/project-backend.git)
+- keep working!
 
 <!--
 **CHW014/CHW014** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
